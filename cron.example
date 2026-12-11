@@ -1,0 +1,4 @@
+# macOS/Linux user crontab. Runs daily at 06:00 in the host's local time.
+# Replace every /absolute/path/to/Bellhaven_Ledger with your actual project path.
+# Install only after the manual command in SCHEDULING.md succeeds.
+0 6 * * * cd "/absolute/path/to/Bellhaven_Ledger" && "/absolute/path/to/Bellhaven_Ledger/.venv/bin/python" run_daily_sync.py --db data/bellhaven_ledger.sqlite3 --token-file data/api_token >> data/daily_sync.log 2>&1
