@@ -1,0 +1,33 @@
+# Credentials
+.env
+.env.*
+api_token
+*.pem
+*.key
+secrets/
+
+# Private assessment data
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.sqlite3-wal
+*.sqlite3-shm
+*.zip
+final_reports/
+backups/
+logs/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
